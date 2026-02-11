@@ -1,0 +1,14 @@
+[font]
+normal = { family = "Hack", style = "Regular" }
+bold = { family = "Hack", style = "Bold" }
+italic = { family = "Hack", style = "Italic" }
+bold_italic = { family = "Hack", style = "Bold Italic" }
+size = 18.0
+offset.x = 1
+
+[colors.primary]
+background = "#232627"
+
+[window.padding]
+x = 1
+y = 1
